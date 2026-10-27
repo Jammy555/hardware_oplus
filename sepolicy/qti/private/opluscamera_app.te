@@ -1,1 +1,3 @@
+app_domain(opluscamera_app)
+
 dontaudit opluscamera_app selinuxfs:file r_file_perms;
