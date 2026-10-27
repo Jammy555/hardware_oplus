@@ -24,6 +24,9 @@
 /(odm|vendor)/lib(64)?/libalog.*\.so                                            u:object_r:same_process_hal_file:s0
 /(odm|vendor)/lib(64)?/libImplicitWatermark\.so                                 u:object_r:same_process_hal_file:s0
 /(odm|vendor)/lib(64)?/libaps.*\.so                                             u:object_r:same_process_hal_file:s0
+/(odm|vendor)/lib(64)?/libmpbase\.so                                            u:object_r:same_process_hal_file:s0
+/(odm|vendor)/lib(64)?/libexif-jpeg-aps\.so                                     u:object_r:same_process_hal_file:s0
+/(odm|vendor)/lib(64)?/libosenseaidlhalclient\.so                               u:object_r:same_process_hal_file:s0
 
 # Charging
 /dev/oplus_chg                                                               u:object_r:oplus_charger_device:s0
