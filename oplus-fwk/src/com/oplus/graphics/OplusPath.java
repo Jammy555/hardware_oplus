@@ -19,4 +19,13 @@ public class OplusPath {
     public void addSmoothRoundRect(RectF rect, float[] radii, Path.Direction dir, float weight) {
         mPath.addRoundRect(rect, radii, dir);
     }
+
+    public void addSmoothRoundRect(float left, float top, float right, float bottom, float rx,
+            float ry, float weight, Path.Direction dir) {
+        mPath.addRoundRect(left, top, right, bottom, rx, ry, dir);
+    }
+
+    public void addSmoothRoundRect(RectF rect, float radius, float weight, Path.Direction dir) {
+        mPath.addRoundRect(rect, radius, radius, dir);
+    }
 }

@@ -19,4 +19,9 @@ public class ViewRootImpl {
     public void registerRtFrameCallback(HardwareRenderer.FrameDrawingCallback callback) {
         mViewRootImpl.registerRtFrameCallback(callback::onFrameDraw);
     }
+
+
+    public void mergeWithNextTransaction(SurfaceControl.Transaction transaction, long frameNumber) {
+        mViewRootImpl.mergeWithNextTransaction(transaction, frameNumber);
+    }
 }

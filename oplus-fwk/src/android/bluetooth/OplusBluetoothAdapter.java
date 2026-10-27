@@ -17,6 +17,8 @@ public class OplusBluetoothAdapter {
         return sAdapter;
     }
 
+    public int getBluetoothConnectionCount() { return 0; }
+
     public static OplusBluetoothAdapter getDefaultAdapter() {
         return getOplusBluetoothAdapter();
     }

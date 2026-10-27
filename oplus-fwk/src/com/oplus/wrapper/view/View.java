@@ -15,4 +15,17 @@ public class View {
         }
         return new ViewRootImpl(viewRootImpl);
     }
+
+
+    public boolean isVisibleToUser() {
+        return mView.isVisibleToUser();
+    }
+
+    public static int[] getLocationOnScreen(android.view.View view) {
+        int[] location = new int[2];
+        if (view != null) {
+            view.getLocationOnScreen(location);
+        }
+        return location;
+    }
 }
