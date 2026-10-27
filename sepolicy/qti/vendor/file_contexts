@@ -18,6 +18,7 @@
 /vendor/lib64/libipebpsstriping(170)?\.so                                       u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libgpudataproducer\.so                                         u:object_r:same_process_hal_file:s0
 /(odm|vendor)/lib(64)?/libOPAlgoCam.*\.so                                       u:object_r:same_process_hal_file:s0
+/(odm|vendor)/lib(64)?/libAlgo.*\.so                                            u:object_r:same_process_hal_file:s0
 /(odm|vendor)/lib(64)?/libai_perception.*\.so                                   u:object_r:same_process_hal_file:s0
 /(odm|vendor)/lib(64)?/libaisd\.so                                              u:object_r:same_process_hal_file:s0
 /(odm|vendor)/lib(64)?/libalog.*\.so                                            u:object_r:same_process_hal_file:s0
