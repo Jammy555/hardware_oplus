@@ -43,4 +43,9 @@ public class FlexibleTaskView extends SurfaceView {
     public void resize(Rect rect) {}
 
     public void release() {}
+
+    @Override
+    public void setVisibility(int visibility) {
+        super.setVisibility(visibility);
+    }
 }
