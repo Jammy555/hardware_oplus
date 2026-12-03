@@ -36,13 +36,14 @@ allow system_app sysfs_io_sched:file r_file_perms;
 # cgroup access
 allow system_app cgroup:dir search;
 
-set_prop(system_app, exported_system_prop)
+get_prop(system_app, vendor_powertools_status_prop)
+
+# PowerTools - LPM levels sleep parameter and UFS clkscale reading
+r_dir_file(system_app, vendor_sysfs_msm_power)
+r_dir_file(system_app, vendor_sysfs_scsi_host)
 
 # USB fast charge
 rw_dir_file(system_app, vendor_sysfs_fastcharge)
-
-# Vibrator
-rw_dir_file(system_app, sysfs_vibrator)
 
 # Zram
 r_dir_file(system_app, sysfs_zram)
@@ -59,7 +60,7 @@ allow system_app proc_meminfo:file { read open getattr };
 
 # PowerTools - Network Kernel Tuning (TCP Congestion Control & PLB)
 allow system_app proc_net:dir search;
-allow system_app proc_net:file rw_file_perms;
+allow system_app proc_net:file r_file_perms;
 
 # Binder calls to HALs
 allow system_app hal_audio_default:binder call;

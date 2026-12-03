@@ -1,0 +1,10 @@
+# Reading an app installed on the Incremental File System checks how much of the
+# APK is loaded (libincfs, INCFS_IOCTL_GET_FILLED_BLOCKS); AOSP grants it to
+# priv_app only.
+allowxperm system_app apk_data_file:file ioctl INCFS_IOCTL_GET_FILLED_BLOCKS;
+get_prop(system_app, incremental_prop)
+
+set_prop(system_app, system_powertools_tcp_prop)
+
+# Allow DeviceSettings (system_app) to query vendor.oplus.hardware.radio AIDL/HIDL HALs
+hal_client_domain(system_app, hal_telephony)

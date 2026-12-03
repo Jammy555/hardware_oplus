@@ -8,3 +8,6 @@ allow hal_bluetooth_default vendor_ramdump_vendor_data_file:file { create getatt
 # Allow BT HAL to search its vendor data directory for
 # persistent pairing and profile data
 allow hal_bluetooth_default vendor_bt_data_file:dir search;
+
+# The QTI HAL looks for /sys/kernel/tracing/instances/hsuart on every start
+allow hal_bluetooth_default debugfs_tracing_instances:dir search;

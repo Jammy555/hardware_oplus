@@ -8,6 +8,9 @@ set_prop(vendor_init, vendor_oplus_touch_prop)
 set_prop(vendor_init, vendor_thermal_engine_prop)
 set_prop(vendor_init, vendor_ims_prop)
 
+get_prop(vendor_init, system_powertools_tcp_prop)
+set_prop(vendor_init, vendor_powertools_status_prop)
+
 # Bluetooth
 set_prop(vendor_init, exported_bluetooth_prop)
 

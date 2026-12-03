@@ -30,3 +30,6 @@ vendor_internal_prop(vendor_vold_prop)
 
 # Widevine
 vendor_internal_prop(vendor_wvmkiller_prop)
+
+# PowerTools status shared with DeviceSettings.
+vendor_public_prop(vendor_powertools_status_prop)

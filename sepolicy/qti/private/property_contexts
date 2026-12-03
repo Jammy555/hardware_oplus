@@ -13,6 +13,7 @@ persist.sys.oplus.autotest.    u:object_r:exported_system_prop:s0
 persist.bluetooth.a2dp_aac_abr.enable   u:object_r:exported_bluetooth_prop:s0
 persist.sys.bt.a2dp.pendingtime    u:object_r:exported_system_prop:s0
 bluetooth.device_id.vendor_id     u:object_r:exported_bluetooth_prop:s0 exact int
+bluetooth.device_id.product_id    u:object_r:exported_bluetooth_prop:s0 exact int
 
 # Camera
 cam.algo.                        u:object_r:exported_system_prop:s0
@@ -30,7 +31,6 @@ ro.vendor.oplus.regionmark       u:object_r:exported_system_prop:s0
 # Display
 awb.purecolor.enable               u:object_r:exported_system_prop:s0
 persist.oplus.display.vrr.         u:object_r:exported_system_prop:s0
-persist.sys.display.iris.absent    u:object_r:system_oplus_iris_prop:s0
 ro.oplus.display.                  u:object_r:exported_system_prop:s0
 
 # Engineering
@@ -68,7 +68,8 @@ sys.oplus.high.performance    u:object_r:exported_system_prop:s0
 # PowerTools
 sys.perf_mode_active                             u:object_r:exported_system_prop:s0
 persist.sys.perf_mode_saved                      u:object_r:exported_system_prop:s0
-sys.kprofiles.restore_freq                       u:object_r:exported_system_prop:s0
+sys.perf_mode_applied                            u:object_r:exported_system_prop:s0 exact int
+sys.powertools.tcp                               u:object_r:system_powertools_tcp_prop:s0 exact string
 persist.sys.parts.gpu.min_frequency              u:object_r:exported_system_prop:s0
 persist.sys.parts.gpu.max_frequency              u:object_r:exported_system_prop:s0
 persist.sys.parts.gpu.min_clock                  u:object_r:exported_system_prop:s0

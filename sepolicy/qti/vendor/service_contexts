@@ -14,15 +14,9 @@ vendor.oplus.hardware.communicationcenter.IDmtpService/default    u:object_r:hal
 # CommonDcs
 vendor.oplus.hardware.commondcs.ICommonDcsAidlHalService/default    u:object_r:hal_oplus_commondcs_aidl_service:s0
 
-# CWB
-vendor.oplus.hardware.cwb.ICwbService/default    u:object_r:hal_oplus_cwb_aidl_service:s0
-
 # Display
 vendor.oplus.hardware.displaycolorfeature.IDisplayColorFeature/default   u:object_r:hal_oplus_displaycolor_aidl_service:s0
 vendor.oplus.hardware.displaypanelfeature.IDisplayPanelFeature/default   u:object_r:hal_oplus_displaypanel_aidl_service:s0
-
-# Display (Pixelworks)
-vendor.pixelworks.hardware.display.IIris/default    u:object_r:hal_display_iris_aidl_service:s0
 
 # EID
 vendor.oplus.hardware.eid.IEidDevice/default    u:object_r:hal_oplus_eid_service:s0
@@ -56,6 +50,12 @@ vendor.oplus.hardware.appradioaidl.IAppRadioStable/OplusAppRadio0    u:object_r:
 vendor.oplus.hardware.appradioaidl.IAppRadioStable/OplusAppRadio1    u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.ims.IImsStable/OplusImsRadio0                  u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.ims.IImsStable/OplusImsRadio1                  u:object_r:hal_radio_service:s0
+vendor.oplus.hardware.radio.IOplusRadio/default                      u:object_r:hal_radio_service:s0
+vendor.oplus.hardware.radio.IOplusRadio/slot0                        u:object_r:hal_radio_service:s0
+vendor.oplus.hardware.radio.IOplusRadio/slot1                        u:object_r:hal_radio_service:s0
+vendor.oplus.hardware.radio.IOplusRadio/slot2                        u:object_r:hal_radio_service:s0
+vendor.oplus.hardware.radio.IOplusRadio/oplus_slot1                  u:object_r:hal_radio_service:s0
+vendor.oplus.hardware.radio.IOplusRadio/oplus_slot2                  u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.radio.IRadioStable/OplusRadio0                 u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.radio.IRadioStable/OplusRadio1                 u:object_r:hal_radio_service:s0
 
