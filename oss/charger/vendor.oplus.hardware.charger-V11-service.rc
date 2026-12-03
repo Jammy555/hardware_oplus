@@ -1,0 +1,19 @@
+on boot
+    chown system system /sys/class/oplus_chg/battery/chg_enable
+    chown system system /sys/class/oplus_chg/battery/mmi_charging_enable
+    chown system system /sys/class/oplus_chg/battery/cool_down
+    chown system system /sys/class/oplus_chg/battery/ship_mode
+    chown system system /sys/class/oplus_chg/battery/call_mode
+    chown system system /sys/class/oplus_chg/usb/otg_switch
+    chown system system /sys/class/oplus_chg/usb/connect_disable
+    chown system system /sys/class/oplus_chg/common/chg_enable
+    chown system system /sys/class/oplus_chg/common/call_on
+    chown system system /sys/class/oplus_chg/common/camera_on
+    chown system system /sys/class/oplus_chg/common/ship_mode
+    chown system system /proc/charger/charger_factorymode_test
+
+service vendor.oplus.charger-V11 /odm/bin/hw/vendor.oplus.hardware.charger-V11-service
+    class hal
+    user system
+    group system
+    interface aidl vendor.oplus.hardware.charger.ICharger/default
