@@ -25,6 +25,10 @@
  * WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
  * OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
  * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *
+ * ​​​​​Changes from Qualcomm Technologies, Inc. are provided under the following license:
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
  */
 
 #define LOG_TAG "vendor.qti.hardware.vibrator.service"
@@ -35,13 +39,15 @@
 
 #include "Vibrator.h"
 
-using aidl::android::hardware::vibrator::Vibrator;
+using aidl::android::hardware::vibrator::VibratorOL;
 
 int main() {
     ABinderProcess_setThreadPoolMaxThreadCount(0);
-    std::shared_ptr<Vibrator> vib = ndk::SharedRefBase::make<Vibrator>();
+    ABinderProcess_startThreadPool();
 
-    const std::string instance = std::string() + Vibrator::descriptor + "/default";
+    std::shared_ptr<VibratorOL> vib = ndk::SharedRefBase::make<VibratorOL>();
+
+    const std::string instance = std::string() + VibratorOL::descriptor + "/default";
     binder_status_t status = AServiceManager_addService(vib->asBinder().get(), instance.c_str());
     CHECK(status == STATUS_OK);
 
