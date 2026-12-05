@@ -1,0 +1,49 @@
+//
+// Copyright (C) 2024 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+aidl_interface {
+    name: "vendor.qti.hardware.alarm",
+    owner: "qti",
+    vendor_available: true,
+    srcs: ["vendor/qti/hardware/alarm/*.aidl"],
+    stability: "vintf",
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            enabled: true,
+            platform_apis: true,
+        },
+        ndk: {
+            enabled: true,
+        },
+    },
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
+
+cc_binary {
+    name: "vendor.qti.hardware.alarm-service",
+    vendor: true,
+    relative_install_path: "hw",
+    init_rc: ["vendor.qti.hardware.alarm-service.rc"],
+    vintf_fragments: ["vendor.qti.hardware.alarm-service.xml"],
+    srcs: [
+        "Alarm.cpp",
+        "service.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "vendor.qti.hardware.alarm-V1-ndk",
+    ],
+}

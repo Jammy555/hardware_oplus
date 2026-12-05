@@ -1,0 +1,5 @@
+service vendor.alarm-hal-default /vendor/bin/hw/vendor.qti.hardware.alarm-service
+    class hal
+    user system
+    group system
+
