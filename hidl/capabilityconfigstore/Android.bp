@@ -1,0 +1,39 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "vendor.qti.hardware.capabilityconfigstore@1.0-impl",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: [
+        "CapabilityConfigStore.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "libhidlbase",
+        "libtinyxml2",
+        "libutils",
+        "vendor.qti.hardware.capabilityconfigstore@1.0",
+    ],
+}
+
+cc_binary {
+    name: "vendor.qti.hardware.capabilityconfigstore@1.0-service",
+    vendor: true,
+    relative_install_path: "hw",
+    init_rc: ["vendor.qti.hardware.capabilityconfigstore@1.0-service.rc"],
+    required: ["vendor.qti.hardware.capabilityconfigstore@1.0-impl"],
+    srcs: [
+        "service.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "libhidlbase",
+        "libutils",
+        "vendor.qti.hardware.capabilityconfigstore@1.0",
+    ],
+}
+
