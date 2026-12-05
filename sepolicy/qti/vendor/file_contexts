@@ -228,6 +228,9 @@
 # Widevine
 /vendor/bin/wvmkiller    u:object_r:vendor_wvmkiller_exec:s0
 
+# Bluetooth
+/vendor/bin/hw/android\.hardware\.bluetooth-service\.qti    u:object_r:hal_bluetooth_default_exec:s0
+
 # Wireless charging
 /(odm|vendor/odm)/bin/hw/gauged       u:object_r:wlchgmonitor_exec:s0
 /(odm|vendor/odm)/bin/hw/wlschgd      u:object_r:wlchgmonitor_exec:s0
