@@ -12,6 +12,7 @@ hal_attribute_service(vendor_hal_oplus_sensor, hal_oplus_sensor_aidl_service)
 
 allow hal_oplus_sensor_aidl block_device:dir search;
 allow hal_oplus_sensor_aidl vendor_reserve_partition:blk_file r_file_perms;
+allow hal_oplus_sensor_aidl vendor_reserve_partition:blk_file write;
 
 allow hal_oplus_sensor_aidl mnt_vendor_file:dir search;
 
@@ -19,3 +20,15 @@ r_dir_file(hal_oplus_sensor_aidl, vendor_persist_engineer_file)
 r_dir_file(hal_oplus_sensor_aidl, vendor_persist_sensors_file)
 rw_dir_file(hal_oplus_sensor_aidl, vendor_proc_eng_cali_file)
 rw_dir_file(hal_oplus_sensor_aidl, vendor_proc_oplus_als_file)
+
+# /proc/oplusVersion/prjName (read prjName for storage-mode selection)
+r_dir_file(hal_oplus_sensor_aidl, vendor_proc_oplus_version)
+
+# /odm/etc/sensor/sensor_config.json (getSensorConfig)
+r_dir_file(hal_oplus_sensor_aidl, vendor_configs_file)
+
+# /mnt/vendor/persist/camera/ (spectrum calibration write-back)
+rw_dir_file(hal_oplus_sensor_aidl, vendor_persist_camera_file)
+
+# ro.vendor.oplus.sensor.* properties
+get_prop(hal_oplus_sensor_aidl, vendor_sensors_prop)
