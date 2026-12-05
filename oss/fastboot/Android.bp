@@ -1,0 +1,30 @@
+//
+// SPDX-FileCopyrightText: 2022 The Android Open Source Project
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "android.hardware.fastboot-service.oplus_recovery",
+    init_rc: ["android.hardware.fastboot-service.oplus_recovery.rc"],
+    vintf_fragments: ["android.hardware.fastboot-service.oplus.xml"],
+    recovery: true,
+    relative_install_path: "hw",
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wextra",
+    ],
+    srcs: [
+        "Fastboot.cpp",
+        "main.cpp",
+    ],
+    shared_libs: [
+        "android.hardware.fastboot-V1-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+}
